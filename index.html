@@ -7,8 +7,8 @@
     <link rel="manifest" href="/POS-System/app.webmanifest">
     <link rel="apple-touch-icon" href="/POS-System/icon-192.png">
     <title>学校レジ</title>
-    <script type="module" crossorigin src="/POS-System/assets/index-BuH0r8Bl.js"></script>
-    <link rel="stylesheet" crossorigin href="/POS-System/assets/index-CwdipnT3.css">
+    <script type="module" crossorigin src="/POS-System/assets/index-Cor2HPfO.js"></script>
+    <link rel="stylesheet" crossorigin href="/POS-System/assets/index-BFCn4fHo.css">
   </head>
   <body>
     <main id="app">
@@ -24,7 +24,10 @@
           <div class="target"><i></i><i></i><i></i><i></i></div>
           <button id="restart" aria-label="カメラを再開" data-do="camera"></button>
         </div>
-        <div id="camStatus" role="status"></div>
+        <div class="feedback">
+          <div id="savedSale" role="status" hidden></div>
+          <div id="camStatus" role="status" aria-atomic="true"></div>
+        </div>
         <div class="row mirror" id="actions">
           <button data-do="find" id="find"></button>
           <button id="scan" class="primary"></button>
