@@ -1,8 +1,8 @@
 // Build substitutes only the revision, mode and local asset list.
 const root = self.registration.scope
 const prefix = `school-pos:${root}:`
-const core = `${prefix}e0c2c3f1e64a4c5d`
-const files = ["app.webmanifest","assets/decode-CQkLKUEX.js","assets/fixture-Fd71i2p7.js","assets/index-BVTk1WlL.css","assets/index-C7I19yaQ.js","assets/workbook-7WezE_er.js","assets/zxing_reader-xXr49bmf.wasm","icon-192.png","icon-512.png","index.html"]
+const core = `${prefix}b11755baeebfc956`
+const files = ["app.webmanifest","assets/decode-CQkLKUEX.js","assets/fixture-C6x7iHtQ.js","assets/index-BDMEiSJQ.css","assets/index-DMbYLICM.js","assets/workbook-iKBGzlBd.js","assets/zxing_reader-xXr49bmf.wasm","icon-192.png","icon-512.png","index.html"]
 const optional = Boolean(0)
 const extra = ["merge/index.html", "merge/app.js", "merge/style.css"]
 const addons = `${core}:addon`
