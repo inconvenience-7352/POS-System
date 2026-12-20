@@ -1,0 +1,1 @@
+import{a as e,i as t,o as n,t as r}from"./index-31606mLO.js";function i(i,a,o=1e4){let s=a.products.find(e=>e.active),c=r(t(a),s.id);return c.received=n(c.lines),Array.from({length:o},(t,n)=>e({...c,id:crypto.randomUUID()},i,n+1,new Date(Date.UTC(2026,4,2,1)+Math.floor(n/25)*1e3).toISOString()))}export{i as fixture};
